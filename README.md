@@ -37,7 +37,7 @@ scripts/validate-gallery.mjs  validates the five-screenshot rule
   - A project with `gallery: '<Project name>'` gets a **View screenshots** button only when its album contains the expected number of distinct images: five by default, or an explicitly approved `gallerySize` in `content-data.js`.
   - A project with `links: [{ label, url }]` gets external link buttons (GitHub, App Store, demo video, write-up).
 - **Gallery media**: each visible album defaults to **exactly five distinct, quality screenshots**. Admiral Insurance has an owner-approved exception of four, matching its complete official App Store set (`gallerySize: 4`). Curate complete albums in `gallery-data.js` (`type: 'image'`, `src`, `width`, `height`, `project`, `caption`). Preserve full frames, maximum 2000px. Keep incomplete sets in `docs/gallery-pending.json`; their Projects descriptions remain visible. Run `node scripts/validate-gallery.mjs` after editing. The runtime also hides albums that violate their expected size.
-- After changing `styles.css`, `duo.css`, `app-safari.js` or `content-data.js`, bump its `?v=` query parameter in `index.html` to bust caches.
+- After changing `styles.css`, `duo.css`, `app-safari.js`, `content-data.js` or `gallery-data.js`, bump its `?v=` query parameter in `index.html` to bust caches.
 
 ## Running locally
 
@@ -63,10 +63,10 @@ iOS-inspired design tokens live at the top of `styles.css`: system palette (`#00
 
 ## Screenshot provenance
 
-Gallery additions and simulator build notes are recorded in [docs/gallery-captures.md](docs/gallery-captures.md). The gallery currently includes **89 screenshots across 18 projects: seventeen albums of five and Admiral Insurance with four**. Client-app sources are recorded in [docs/app-store-client-screenshots.json](docs/app-store-client-screenshots.json). BeamBike and six other incomplete albums are hidden until five quality screenshots are available. Their project descriptions and original media are preserved.
+Gallery additions and build notes are recorded in [docs/gallery-captures.md](docs/gallery-captures.md). The gallery contains **99 screenshots across 20 projects: nineteen albums of five and Admiral Insurance with four**. Client-app sources are recorded in [docs/app-store-client-screenshots.json](docs/app-store-client-screenshots.json). Six incomplete albums are tracked in [docs/gallery-pending.json](docs/gallery-pending.json).
 
 ## Updating the downloadable CV
 
 `MilosStevanovicResume.pdf` is the approved default CV: the two-page visual resume with a photo, Senior Software Engineer title, and native iOS, Android and web projects. The primary **Download CV** action serves this file. Replace it only with an approved updated PDF, preserve its layout, and bump its download query version in `index.html`.
 
-`MilosStevanovicResume-Platform.pdf` remains a separate iOS/macOS-focused alternative. `cv/build_resume.py` generates the older text-based variants; it is not the source of the approved visual CV. When using that generator, pass an explicit `--output` path to avoid overwriting the default resume. Render and review both pages after any PDF content edits.
+Build the iOS/macOS-focused CV with `python3 cv/build_resume.py --variant platform --output MilosStevanovicResume-Platform.pdf` (requires ReportLab). Always pass the output path to preserve the visual CV. Render and review both pages after changing either PDF.

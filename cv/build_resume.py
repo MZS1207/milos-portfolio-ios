@@ -1,4 +1,4 @@
-"""Rebuild the public two-page CV. Requires reportlab; pass --output to override."""
+"""Build the text-based CV variants with ReportLab."""
 from pathlib import Path
 import argparse
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, KeepTogether
@@ -88,12 +88,12 @@ for label, value in expertise:
  add(f'<b>{label}:</b> {value}')
 section('Professional experience')
 role('Independent Senior Software Engineer','Self-employed','Sep 2026 - Present',[
- 'Builds native Apple apps, web platforms and games, from architecture and API integration to release preparation.',
+ 'Builds native Apple apps, web platforms and games. Released FIMORA and Live Chess: Realm Duel on the App Store.',
  'Uses coding agents with hands-on review and build/test validation; available for full-time and contract work.'
 ])
 role('Senior iOS Developer (Senior Engineer)','Endava','Jan 2022 - Aug 2026',[
  'Led iOS development for insurance and telecom clients, owning application lifecycles from concept to production with SwiftUI, UIKit, Combine and MVVM / Clean Architecture.',
- 'Worked on Ding payment and account flows and the DXP insurance platform; see selected client projects.',
+ 'Worked on Ding payment and account flows and contributed to the Admiral Insurance iOS app.',
  'As Career Coach, mentored iOS developers through growth plans and 1:1 sessions, conducted technical interviews and contributed to coding standards.'
 ], 'Additional roles: AI Champion, Dec 2025 - Aug 2026; Career Coach, Mar 2024 - Aug 2026.')
 role('Senior iOS Developer','Darwin Digital','Nov 2019 - Jan 2022',[
@@ -111,18 +111,20 @@ add('Selected work','name')
 add('Native apps · Web platforms · Games · Product delivery','role')
 add('Screenshots and project details: <link href="https://mzs1207.github.io/milos-portfolio-ios/#gallery" color="#1764AC">mzs1207.github.io/milos-portfolio-ios</link>','small')
 section('Client projects')
-compact_project('DXP - Insurance Platform | Endava, 2024 - Aug 2026','Contributed to mobile and cross-platform implementation, with a consistent experience across devices.','Swift · SwiftUI · Combine · CI/CD')
+compact_project('Admiral Insurance | Endava','Contributed to the Admiral Insurance iOS app over four years, delivering a consistent mobile experience.','Swift · SwiftUI · Combine · CI/CD')
 compact_project('Ding - Global Mobile Recharge | Endava, 2023 - 2024','Worked on secure payments and account flows for the iOS app of a platform serving 150+ countries.','Swift · Stripe SDK · Core Data')
 compact_project('Schüco SmartTouch | Freelance, 2024 - 2025','Revived an inherited smart-door app: Bluetooth unlock, Touch ID, remote access and live door status.','Swift · Core Bluetooth · Push Notifications')
 section('Selected independent engineering')
+compact_project('FIMORA - iPhone Nutrition &amp; Habits','Built and <link href="https://apps.apple.com/rs/app/fimora/id6838931611" color="#1764AC">released</link> a food diary with a bilingual offline catalog of about 9,000 foods and optional Apple Health integration.','Swift · SwiftUI · HealthKit')
 compact_project('Translato - Native macOS Translation Workspace','Built bilingual editing, local translation memory, document previews and OCR. <link href="https://apps.apple.com/rs/app/translato/id6815766459?mt=12" color="#1764AC">Published on the Mac App Store</link>.','SwiftUI · SQLite / GRDB · PDFKit · Vision')
-compact_project('Pet Buddy &amp; NoteVita - Native iPhone / iPad Products','Pet-care timelines, reminders and PDF reports; offline family health records, encrypted backup/import and purchase flows.','SwiftUI · SwiftData · Swift Concurrency · CryptoKit · StoreKit 2')
-compact_project('Sjaj - Web, Mobile &amp; API Platform','Developing a cleaning-business platform: manager dashboard, customer booking, job checklists and shared web/mobile contracts. Portfolio shows seeded demo data.','TypeScript · Next.js · React Native / Expo · NestJS · PostgreSQL')
-compact_project('Wellness Spot - Responsive Customer Workspace','Built customer views for measurements, progress, nutrition plans and package status, with desktop and phone navigation. Portfolio uses synthetic data.','TypeScript · React · Next.js · Responsive Web')
+compact_project('Pet Buddy &amp; NoteVita - Native iPhone / iPad Products','Built pet-care timelines, PDF reports and offline family health records with encrypted backup.','SwiftUI · SwiftData · Swift Concurrency · CryptoKit · StoreKit 2')
+compact_project('Sjaj - Web, Mobile &amp; API Platform','Built manager scheduling, job checklists and customer booking around a shared web and mobile API.','TypeScript · Next.js · React Native / Expo · NestJS · PostgreSQL')
+compact_project('Wellness Spot - Native Mobile &amp; Web','Built iOS and Android features for wellness plans, packages and progress, plus a separate Next.js operations portal.','SwiftUI · Kotlin · Jetpack Compose · Next.js')
 compact_project('Touchline Atlas - Football Management Games','Built iPhone/iPad and native macOS experiences for career progression, squad management, tactics and saved games.','Swift · SwiftUI · AppKit · Simulation · Local Persistence')
-compact_project('Cute Bubble Chase, Neon Rebels &amp; BugCorpGame','Arcade gameplay and power-ups; solo/local-network co-op shooter; deterministic card-duel systems. Independent game projects at different release stages.','Swift · SwiftUI · SpriteKit · Network.framework · Gameplay Systems')
+compact_project('Live Chess: Realm Duel - 3D Chess for iPhone &amp; iPad','<link href="https://apps.apple.com/rs/app/live-chess-realm-duel/id6823383940" color="#1764AC">Released</link> animated chess with an offline opponent, local and Game Center multiplayer, and tabletop AR.','Game Center · Local Networking · Augmented Reality')
+compact_project('The Last Inquisitor - Mobile Action RPG in Development','Built playable isometric exploration, touch combat, quest dialogue and an illustrated world atlas.','Unity · C# · URP · Blender')
 section('Engineering leadership & workflows')
-add('Former Endava AI Champion and Career Coach. Built The Hive, a personal AI-assisted development system used across independent apps, web platforms and games, with hands-on engineering review.','small')
+add('Built The Hive for AI-assisted delivery of independent apps, web platforms and games, with hands-on review.','small')
 
 def footer(canvas,doc):
     canvas.setStrokeColor(colors.HexColor('#D9E3EB'));canvas.line(40,35,A4[0]-40,35)

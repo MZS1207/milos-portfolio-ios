@@ -99,7 +99,7 @@
     </script>
 
     <link rel="stylesheet" href="styles.css?v=20261126-product-engineering">
-    <link rel="stylesheet" href="duo.css?v=20261126-product-engineering">
+    <link rel="stylesheet" href="duo.css?v=20261211-gallery-picker">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -147,7 +147,7 @@
                             </div>
                             <h2 class="profile-name">Miloš Stevanović</h2>
                             <p class="profile-role"><span>Senior Software Engineer</span><span class="profile-stack">Mobile &amp; Product Engineering</span><span class="profile-stack">iOS (Swift) · Android (Kotlin) · Web</span></p>
-                            <a href="MilosStevanovicResume.pdf?v=20261126-product-engineering" download="MilosStevanovicResume.pdf" class="list-item profile-download">
+                            <a href="MilosStevanovicResume.pdf?v=20261211-selected-work" download="MilosStevanovicResume.pdf" class="list-item profile-download">
                                 <span class="list-icon orange" aria-hidden="true">
                                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
                                 </span>
@@ -224,7 +224,7 @@
                                     <span class="list-content"><strong>App Store</strong><small>My apps · Milos Stevanovic</small></span>
                                     <svg class="list-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
                                 </a>
-                                <a href="MilosStevanovicResume-Platform.pdf?v=20261026-hive-overview" download="MilosStevanovicResume-Platform.pdf" class="list-item">
+                                <a href="MilosStevanovicResume-Platform.pdf?v=20261211-selected-work" download="MilosStevanovicResume-Platform.pdf" class="list-item">
                                     <span class="list-icon orange">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
                                     </span>
@@ -649,6 +649,21 @@
 
                         <div class="card">
                             <h3 class="card-title">Recent Projects</h3>
+                            <div class="project-card" data-project="fimora">
+                                <div class="project-header"><span class="project-icon" aria-hidden="true">🏃</span><div><h4 class="project-name">FIMORA</h4><small class="project-type">Nutrition &amp; Habits · iPhone</small></div><svg class="list-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div>
+                                <p class="project-desc">Released a native iPhone nutrition and habits app with a bilingual offline food catalog, a food diary and optional Apple Health integration.</p>
+                                <div class="tag-cloud compact"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">HealthKit</span><span class="tag">📷 5 shots</span></div>
+                            </div>
+                            <div class="project-card" data-project="livechess">
+                                <div class="project-header"><span class="project-icon" aria-hidden="true">♟️</span><div><h4 class="project-name">Live Chess: Realm Duel</h4><small class="project-type">Animated 3D Chess · iPhone &amp; iPad</small></div><svg class="list-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div>
+                                <p class="project-desc">Released animated 3D chess with an offline computer opponent, local and Game Center multiplayer, and tabletop AR.</p>
+                                <div class="tag-cloud compact"><span class="tag">Game Center</span><span class="tag">Local Networking</span><span class="tag">Augmented Reality</span><span class="tag">📷 5 shots</span></div>
+                            </div>
+                            <div class="project-card" data-project="lastinquisitor">
+                                <div class="project-header"><span class="project-icon" aria-hidden="true">⚔️</span><div><h4 class="project-name">The Last Inquisitor</h4><small class="project-type">Isometric Mobile Action RPG · In Development</small></div><svg class="list-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div>
+                                <p class="project-desc">An independent Unity RPG with playable exploration, touch combat, quest dialogue and an illustrated atlas of the Ashen Valley.</p>
+                                <div class="tag-cloud compact"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">URP</span><span class="tag">📷 5 shots</span></div>
+                            </div>
                             <div class="project-card" data-project="nebnik">
                                 <div class="project-header"><span class="project-icon">🌙</span><div><h4 class="project-name">Nebnik</h4><small class="project-type">Offline Star Almanac · iPhone</small></div><svg class="list-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div>
                                 <p class="project-desc">A native offline almanac combining an on-device sky overview, mythology, original stories, a bestiary and a dream book. Available in English and Serbian without an account or backend.</p>
@@ -668,16 +683,6 @@
                                 <div class="project-header"><span class="project-icon">⚽</span><div><h4 class="project-name">Touchline Atlas — macOS</h4><small class="project-type">Native Desktop Football Management Game</small></div><svg class="list-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div>
                                 <p class="project-desc">A native macOS football-management simulation with a career workspace, club news, squad management, tactics, transfers and saved-game systems. Its desktop interface adapts football-management workflows to a resizable Mac window.</p>
                                 <div class="tag-cloud compact"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">AppKit</span><span class="tag">📷 5 shots</span></div>
-                            </div>
-                            <div class="project-card" data-project="fitpilot">
-                                <div class="project-header"><span class="project-icon">🏃</span><div><h4 class="project-name">FitPilot</h4><small class="project-type">In Development · Native iOS Fitness Companion</small></div><svg class="list-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div>
-                                <p class="project-desc">A native iOS fitness companion in development, bringing daily nutrition, movement planning and progress into a calm SwiftUI interface.</p>
-                                <div class="tag-cloud compact"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">iOS</span><span class="tag">📷 5 shots</span></div>
-                            </div>
-                            <div class="project-card" data-project="lastinquisitor">
-                                <div class="project-header"><span class="project-icon">⚔️</span><div><h4 class="project-name">The Last Inquisitor</h4><small class="project-type">In Development · Mobile 3D Environment Prototype</small></div><svg class="list-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div>
-                                <p class="project-desc">An early mobile-first dark-fantasy project in Unity. The current playable environment explores an isometric forest and chapel scene, touch camera controls, lighting, scene readability and physical-device performance.</p>
-                                <div class="tag-cloud compact"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">URP</span></div>
                             </div>
                         </div>
 
@@ -1101,8 +1106,8 @@
         </div>
     </div>
 
-    <script src="content-data.js?v=20261126-product-engineering"></script>
-    <script src="gallery-data.js?v=20261126-product-engineering"></script>
+    <script src="content-data.js?v=20261211-selected-work"></script>
+    <script src="gallery-data.js?v=20261211-selected-work"></script>
     <script src="app-safari.js?v=20261026-client-apps"></script>
 </body>
 </html>

@@ -8,6 +8,126 @@
 window.GALLERY_ITEMS = [
     {
         "type": "image",
+        "src": "gallery/fimora-20261211-today.jpg",
+        "width": 897,
+        "height": 1950,
+        "project": "FIMORA",
+        "caption": "iPhone — Daily overview and nutrition targets"
+    },
+    {
+        "type": "image",
+        "src": "gallery/fimora-20261211-food-diary.jpg",
+        "width": 897,
+        "height": 1950,
+        "project": "FIMORA",
+        "caption": "iPhone — Meal logging and macro totals"
+    },
+    {
+        "type": "image",
+        "src": "gallery/fimora-20261211-macro-history.jpg",
+        "width": 897,
+        "height": 1950,
+        "project": "FIMORA",
+        "caption": "iPhone — Macro intake trends over time"
+    },
+    {
+        "type": "image",
+        "src": "gallery/fimora-20261211-movement.jpg",
+        "width": 897,
+        "height": 1950,
+        "project": "FIMORA",
+        "caption": "iPhone — Activity and short movement sessions"
+    },
+    {
+        "type": "image",
+        "src": "gallery/fimora-20261211-progress.jpg",
+        "width": 897,
+        "height": 1950,
+        "project": "FIMORA",
+        "caption": "iPhone — Weight trends and weekly review"
+    },
+    {
+        "type": "image",
+        "src": "gallery/live-chess-20261211-classic.jpg",
+        "width": 900,
+        "height": 1957,
+        "project": "Live Chess: Realm Duel",
+        "caption": "App Store — Classic board and Living Court pieces"
+    },
+    {
+        "type": "image",
+        "src": "gallery/live-chess-20261211-realms.jpg",
+        "width": 900,
+        "height": 1957,
+        "project": "Live Chess: Realm Duel",
+        "caption": "App Store — Shadowrealm and Lightrealm armies"
+    },
+    {
+        "type": "image",
+        "src": "gallery/live-chess-20261211-blood-moon.jpg",
+        "width": 900,
+        "height": 1957,
+        "project": "Live Chess: Realm Duel",
+        "caption": "App Store — Blood Moon armies and board"
+    },
+    {
+        "type": "image",
+        "src": "gallery/live-chess-20261211-collection.jpg",
+        "width": 900,
+        "height": 1957,
+        "project": "Live Chess: Realm Duel",
+        "caption": "App Store — Collection and army previews"
+    },
+    {
+        "type": "image",
+        "src": "gallery/live-chess-20261211-watch.jpg",
+        "width": 900,
+        "height": 1957,
+        "project": "Live Chess: Realm Duel",
+        "caption": "App Store — Computer vs. computer with move history"
+    },
+    {
+        "type": "image",
+        "src": "gallery/last-inquisitor-20261211-ravenhold.jpg",
+        "width": 2000,
+        "height": 923,
+        "project": "The Last Inquisitor",
+        "caption": "Development build — Ravenhold streets and quest tracking"
+    },
+    {
+        "type": "image",
+        "src": "gallery/last-inquisitor-20261211-sunken-chapel.jpg",
+        "width": 2000,
+        "height": 1125,
+        "project": "The Last Inquisitor",
+        "caption": "Unity development build — Southmere coast and the Sunken Chapel"
+    },
+    {
+        "type": "image",
+        "src": "gallery/last-inquisitor-20261211-marked-beast.jpg",
+        "width": 2000,
+        "height": 923,
+        "project": "The Last Inquisitor",
+        "caption": "Development build — The Marked Beast hunt and touch combat controls"
+    },
+    {
+        "type": "image",
+        "src": "gallery/last-inquisitor-20261211-eastbank-quest.jpg",
+        "width": 1280,
+        "height": 720,
+        "project": "The Last Inquisitor",
+        "caption": "Unity development build — The Silver Road quest dialogue at Eastbank"
+    },
+    {
+        "type": "image",
+        "src": "gallery/last-inquisitor-20261211-world-atlas.jpg",
+        "width": 1398,
+        "height": 646,
+        "project": "The Last Inquisitor",
+        "caption": "Unity development build — Illustrated world atlas with region and quest markers"
+    },
+    {
+        "type": "image",
         "src": "gallery/wellness-spot-20261124-ios-home.jpg",
         "width": 920,
         "height": 2000,
@@ -197,46 +317,6 @@ window.GALLERY_ITEMS = [
         "height": 2000,
         "project": "Admiral Insurance",
         "caption": "iPhone — Official App Store image — Policy details, documents and changes"
-    },
-    {
-        "type": "image",
-        "src": "gallery/fitpilot-20261124-today.jpg",
-        "width": 920,
-        "height": 2000,
-        "project": "FitPilot",
-        "caption": "iPhone simulator — Development build with sample data — Daily overview"
-    },
-    {
-        "type": "image",
-        "src": "gallery/fitpilot-20261124-food.jpg",
-        "width": 920,
-        "height": 2000,
-        "project": "FitPilot",
-        "caption": "iPhone simulator — Development build with sample data — Food diary"
-    },
-    {
-        "type": "image",
-        "src": "gallery/fitpilot-20261124-move.jpg",
-        "width": 920,
-        "height": 2000,
-        "project": "FitPilot",
-        "caption": "iPhone simulator — Development build with sample data — Movement planning"
-    },
-    {
-        "type": "image",
-        "src": "gallery/fitpilot-20261124-progress.jpg",
-        "width": 920,
-        "height": 2000,
-        "project": "FitPilot",
-        "caption": "iPhone simulator — Development build with sample data — Weight trends"
-    },
-    {
-        "type": "image",
-        "src": "gallery/fitpilot-20261124-review.jpg",
-        "width": 920,
-        "height": 2000,
-        "project": "FitPilot",
-        "caption": "iPhone simulator — Development build with sample data — Weekly review"
     },
     {
         "type": "image",

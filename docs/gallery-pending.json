@@ -19,14 +19,6 @@
     },
     {
       "type": "image",
-      "src": "gallery/last-inquisitor-20261026-ipad.jpg",
-      "width": 2000,
-      "height": 1499,
-      "project": "The Last Inquisitor",
-      "caption": "iPad development build — Forest and chapel environment — placeholder hunter"
-    },
-    {
-      "type": "image",
       "src": "gallery/orbit-macos.jpg",
       "width": 1199,
       "height": 768,

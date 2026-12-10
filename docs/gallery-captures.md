@@ -115,3 +115,11 @@ Apple Lookup API provided the image URLs. Downloaded Apple CDN JPEG renditions a
 ## 2026-11-24 — Wellness Spot, ZooPal and FitPilot
 
 Refreshed Wellness Spot and ZooPal with native mobile/tablet captures and retained one synthetic web overview. Added five actual FitPilot simulator screenshots captured from the running development build; sample data, not a release claim. Sources are recorded in `gallery-refresh-20261124.json`. Full frames preserved, JPEG quality 90, maximum dimension 2000 px. No promotional concept art used.
+
+## 2026-12-11 — FIMORA, Live Chess and The Last Inquisitor
+
+- **FIMORA** replaced the FitPilot development album with the five iPhone screenshots from its [App Store listing](https://apps.apple.com/rs/app/fimora/id6838931611): Today, food diary, macro history, movement and progress.
+- **Live Chess: Realm Duel** uses five promotional images from its [App Store listing](https://apps.apple.com/rs/app/live-chess-realm-duel/id6823383940): Classic, Realms, Blood Moon, Collection and Watch. These are the publisher's complete promotional frames.
+- **The Last Inquisitor** uses five December development-build frames. `Ravenhold.jpg` and `The Marked Beast.jpg` came from the Indie Fund screenshot set. The other three came from the Unity review captures `atlas-tamne-litice-bela-pena-20261210/01-Southmere-i-kapela-iz-igre.png`, `chapel-to-ena-20261210/take-2/00375.jpg` and `atlas-juzna-obala-11-13-17-20261209/Atlas-u-igri.png`.
+
+All frames preserve their full aspect ratios at up to 2000 px. The App Store images use Apple CDN JPEG renditions. The Unity captures were exported as JPEGs at quality 90.

@@ -18,10 +18,32 @@ window.CONTENT_DATA = {
 
     /* ---------- Projects ---------- */
     projects: {
-        fitpilot: {"name": "FitPilot", "type": "In Development · Native iOS Fitness Companion", "icon": "🏃", "description": "A native iOS fitness companion in development, bringing daily nutrition, movement planning and progress into a calm SwiftUI interface.", "features": ["Daily nutrition and activity overview", "Food diary and macro summary", "Movement planning and exercise discovery", "Weight trends and weekly review"], "tech": ["Swift", "SwiftUI", "iOS"], "highlights": "Actual iPhone simulator captures from the current development build, using sample data. Not presented as a released app; health integrations and production readiness are not implied.", "gallery": "FitPilot", "gallerySummary": "Five real simulator captures: Today, Food, Move, Progress and weekly review. Development build with sample data."},
+        fimora: {
+            name: 'FIMORA',
+            type: 'Nutrition & Habits · iPhone',
+            icon: '🏃',
+            description: 'I built and released FIMORA, a native iPhone app for logging meals, tracking nutrition and building daily habits. The food diary and bilingual catalog work offline.',
+            features: ['Search about 9,000 foods offline in English or Serbian', 'Adjust portions and see calories and macros for each meal', 'Review nutrition and weight trends over time', 'Track movement and daily habits with optional Apple Health integration'],
+            tech: ['Swift', 'SwiftUI', 'HealthKit'],
+            highlights: 'Developed as FitPilot and released as FIMORA 1.0. The diary stays on the device and requires no account.',
+            gallery: 'FIMORA',
+            gallerySummary: 'Five iPhone screenshots from the App Store listing, showing the daily overview, food diary, macro trends, movement and progress.',
+            links: [{ label: 'FIMORA on the App Store', url: 'https://apps.apple.com/rs/app/fimora/id6838931611' }]
+        },
+        livechess: {
+            name: 'Live Chess: Realm Duel',
+            type: 'Animated 3D Chess · iPhone & iPad',
+            icon: '♟️',
+            description: 'I built and released a 3D chess game with animated armies, themed boards, and play against the computer, a nearby friend or an online opponent.',
+            features: ['Offline computer opponent, pass-and-play and computer vs. computer', 'Nearby matches over the local network and online matches through Game Center', 'Interactive 3D camera and tabletop AR on supported devices', 'Preview themed armies and unlock optional cosmetic packs'],
+            tech: ['Game Center', 'Local Networking', 'Augmented Reality'],
+            gallery: 'Live Chess: Realm Duel',
+            gallerySummary: 'Official App Store artwork showing the classic board, themed armies, the collection and computer vs. computer mode.',
+            links: [{ label: 'Live Chess on the App Store', url: 'https://apps.apple.com/rs/app/live-chess-realm-duel/id6823383940' }]
+        },
         nebnik: {"name": "Nebnik", "type": "Offline Star Almanac · iPhone", "icon": "🌙", "description": "A native offline almanac combining an on-device sky overview, mythology, original stories, a bestiary and a dream book. Available in English and Serbian without an account or backend.", "features": ["On-device sky overview and zodiac reading", "Mythology library, original stories and mythical creatures", "Searchable dream symbols and a local dream journal", "StoreKit access for Plus and the Dream Book"], "tech": ["SwiftUI", "SwiftPM", "StoreKit 2", "Offline Content"], "highlights": "Native iOS implementation with local sky calculations, a bilingual content library and a shared access policy for subscriptions and one-time purchases. The screenshots show the English interface.", "gallery": "Nebnik", "gallerySummary": "Five native iPhone screens: sky, mythology, dream symbols, a constellation story and the bestiary."},
         storagelens: {"name": "StorageLens", "type": "Native macOS Storage Utility", "icon": "💽", "description": "A native macOS utility for inspecting user-approved folders, reviewing duplicates and moving individually selected files to Trash after confirmation. The sandboxed Store edition works with user-selected folders and local processing.", "features": ["User-selected folder inspection and ranked results", "Exact-content duplicate review with a protected copy", "Explicit selection and confirmation before moving files to Trash", "Local processing and native macOS file access"], "tech": ["SwiftUI", "AppKit", "SwiftPM", "macOS Sandbox"], "highlights": "Built separate inspection and cleanup access paths. Store-edition artwork was prepared with synthetic files under a temporary fixture directory.", "gallery": "StorageLens", "gallerySummary": "macOS Store-edition artwork: folder inspection and duplicate review using synthetic sample files."},
-        neonrebels: {"name": "Neon Rebels", "type": "Solo & Local Co-op Shooter · iPhone & iPad", "icon": "🎮", "description": "A native side-scrolling arcade shooter built with SwiftUI and SpriteKit. Features a solo campaign, local-network two-player co-op, multiple weapons, checkpoint progression and distinct boss encounters.", "features": ["Solo play and local-network two-player co-op", "Campaign missions, checkpoints and boss practice", "Multiple weapons, shields and partner revival", "Landscape controls for iPhone and iPad"], "tech": ["SwiftUI", "SpriteKit", "Network.framework", "StoreKit 2"], "highlights": "Independent game, originally developed as Duo Rescue. These build-6 captures show solo gameplay and boss practice; internet multiplayer is not implemented.", "gallery": "Neon Rebels", "gallerySummary": "Five real game captures: menu, garage, solo gameplay and boss practice on iPhone and iPad. Local co-op options are visible; no co-op session is shown."},
+        neonrebels: {"name": "Neon Rebels", "type": "Solo & Local Co-op Shooter · iPhone & iPad", "icon": "🎮", "description": "A native side-scrolling arcade shooter built with SwiftUI and SpriteKit. Features a solo campaign, local-network two-player co-op, multiple weapons, checkpoint progression and distinct boss encounters.", "features": ["Solo play and local-network two-player co-op", "Campaign missions, checkpoints and boss practice", "Multiple weapons, shields and partner revival", "Landscape controls for iPhone and iPad"], "tech": ["SwiftUI", "SpriteKit", "Network.framework", "StoreKit 2"], "highlights": "Independent game, originally developed as Duo Rescue. These build-6 captures show solo gameplay and boss practice; internet multiplayer is not implemented.", "gallery": "Neon Rebels", "gallerySummary": "Five real game captures: menu, garage, solo gameplay and boss practice on iPhone and iPad. Local co-op options are visible; no co-op session is shown.", "links": [{ label: 'Co-op: Neon Rebels on the App Store', url: 'https://apps.apple.com/rs/app/co-op-neon-rebels/id6825910793' }]},
         touchlinemacos: {"name": "Touchline Atlas — macOS", "type": "Native Desktop Football Management Game", "icon": "⚽", "description": "A native macOS football-management simulation with a career workspace, club news, squad management, tactics, transfers and saved-game systems. Its desktop interface adapts football-management workflows to a resizable Mac window.", "features": ["Career dashboard, club news and manager inbox", "Squad, tactics and player roles", "Transfers, scouting and club finances", "Native desktop navigation and save-game systems"], "tech": ["Swift", "SwiftUI", "AppKit", "macOS"], "highlights": "The macOS project was originally named Football Director. Existing release screenshots carry the Touchline Atlas identity and show fictional Avelara Athletic career data.", "gallery": "Touchline Atlas — macOS", "gallerySummary": "Five native macOS release captures: career, tactics, main menu, squad and Club Shop. Career data is fictional."},
         wellnessspot: {
             name: "Wellness Spot",
@@ -45,11 +67,20 @@ window.CONTENT_DATA = {
             gallery: "Sjaj",
             gallerySummary: "Five demo web views covering scheduling, job details, service completion and customer ratings."
         },
-        lastinquisitor: {"name": "The Last Inquisitor", "type": "In Development · Mobile 3D Environment Prototype", "icon": "⚔️", "description": "An early mobile-first dark-fantasy project in Unity. The current playable environment explores an isometric forest and chapel scene, touch camera controls, lighting, scene readability and physical-device performance.", "features": ["Isometric forest and chapel environment", "Pan, pinch-to-zoom and accessible camera buttons", "Original chapel and graveyard scene dressing", "Physical-device lighting and performance validation"], "tech": ["Unity", "C#", "URP", "Blender"], "highlights": "Work in progress: the hunter marker is a placeholder and locomotion/combat are not implemented. The screenshot is an actual iPad development build, not a finished-game claim.", "gallery": "The Last Inquisitor", "gallerySummary": "Actual iPad development-build capture of the forest and chapel art prototype. Placeholder character; combat is not implemented."},
+        lastinquisitor: {
+            name: 'The Last Inquisitor',
+            type: 'Isometric Mobile Action RPG · In Development',
+            icon: '⚔️',
+            description: 'An independent dark-fantasy action RPG built in Unity for mobile. The playable build includes touch combat, quest dialogue and an illustrated atlas of the Ashen Valley.',
+            features: ['Isometric exploration with touch movement and combat controls', 'Monster hunts, quest dialogue and a journal', 'Illustrated world atlas with region and quest markers', 'Playable environments including Ravenhold, Eastbank and the Sunken Chapel'],
+            tech: ['Unity', 'C#', 'URP', 'Blender'],
+            gallery: 'The Last Inquisitor',
+            gallerySummary: 'December development-build captures of Ravenhold, the Sunken Chapel, The Marked Beast hunt, Eastbank quest dialogue and the in-game atlas.'
+        },
         petbuddy: {"name": "Pet Buddy", "type": "Native iPhone & iPad Pet Care Diary", "icon": "🐾", "description": "A native pet-care diary for profiles, daily care records, appointments and documents, with dedicated iPhone and iPad layouts.", "features": ["Multiple pet profiles and care timelines", "Medication, preventive care, diet and vet records", "Care calendar and local reminders", "Daily stories and pet-care quizzes", "PDF reports and measurement trends with Pet Buddy Plus", "Backup and restore with compatible .petdiary archives"], "tech": ["SwiftUI", "SwiftData", "StoreKit 2", "PDFKit"], "highlights": "Built the native care experience and Plus purchase flows while preserving existing pets, attachments and backup compatibility through the Pet Buddy rebrand. Release screenshots show sample pets and care records.", "gallery": "Pet Buddy", "gallerySummary": "Explore the home, pet profiles, care calendar, Plus report options and measurement trends on iPhone and iPad."},
-        notevita: {"name": "NoteVita", "type": "Offline Family Health Diary · iPhone & iPad", "icon": "🌿", "description": "A native, offline health diary with separate family profiles, local health records and encrypted backup, available in Serbian and English.", "features": ["Separate family profiles and searchable health diaries", "Blood pressure, pulse and other measurements", "Medication courses, dose tracking and local reminders", "Health summary, document attachments and PDF sharing", "Password-protected encrypted backup and verified import", "StoreKit 2 Plus access for trends and advanced reports"], "tech": ["SwiftUI", "Swift Concurrency", "CryptoKit", "StoreKit 2"], "highlights": "Designed an offline data architecture with actor-based persistence, atomic protected snapshots and authenticated encrypted backups. No account or backend is needed. Release screenshots show sample family data.", "gallery": "NoteVita", "gallerySummary": "Today, diary, health summary, blood-pressure trends and encrypted backup, with adaptive iPhone and iPad layouts."},
+        notevita: {"name": "NoteVita", "type": "Offline Family Health Diary · iPhone & iPad", "icon": "🌿", "description": "A native, offline health diary with separate family profiles, local health records and encrypted backup, available in Serbian and English.", "features": ["Separate family profiles and searchable health diaries", "Blood pressure, pulse and other measurements", "Medication courses, dose tracking and local reminders", "Health summary, document attachments and PDF sharing", "Password-protected encrypted backup and verified import", "StoreKit 2 Plus access for trends and advanced reports"], "tech": ["SwiftUI", "Swift Concurrency", "CryptoKit", "StoreKit 2"], "highlights": "Designed an offline data architecture with actor-based persistence, atomic protected snapshots and authenticated encrypted backups. No account or backend is needed. Release screenshots show sample family data.", "gallery": "NoteVita", "gallerySummary": "Today, diary, health summary, blood-pressure trends and encrypted backup, with adaptive iPhone and iPad layouts.", "links": [{ label: 'NoteVita on the App Store', url: 'https://apps.apple.com/rs/app/notevita/id6821683893' }]},
 
-        slikovnica: {"name": "Slikovnica", "type": "Native iPhone & iPad Coloring App", "icon": "🎨", "description": "A playful SwiftUI coloring app with illustrated collections, independent region painting and locally saved drawings.", "features": ["110 illustrated pages across six collections", "Region coloring with zoom, undo and eraser", "Locally saved drawings and progress", "Serbian and English interface", "Parental gate and StoreKit 2 collection access"], "tech": ["SwiftUI", "StoreKit 2", "MVVM", "Local Persistence"], "highlights": "A complete native coloring experience with a data-driven illustration catalog and layouts for iPhone and iPad.", "gallery": "Slikovnica", "gallerySummary": "Browse illustrated collections and color each region with a playful palette, undo and eraser. Shown in the English interface."},
+        slikovnica: {"name": "Slikovnica", "type": "Native iPhone & iPad Coloring App", "icon": "🎨", "description": "A playful SwiftUI coloring app with illustrated collections, independent region painting and locally saved drawings.", "features": ["110 illustrated pages across six collections", "Region coloring with zoom, undo and eraser", "Locally saved drawings and progress", "Serbian and English interface", "Parental gate and StoreKit 2 collection access"], "tech": ["SwiftUI", "StoreKit 2", "MVVM", "Local Persistence"], "highlights": "A complete native coloring experience with a data-driven illustration catalog and layouts for iPhone and iPad.", "gallery": "Slikovnica", "gallerySummary": "Browse illustrated collections and color each region with a playful palette, undo and eraser. Shown in the English interface.", "links": [{ label: 'Slikovnica on the App Store', url: 'https://apps.apple.com/rs/app/slikovnica/id6817681242' }]},
         translato: {"name": "Translato", "type": "Native macOS Translation Workspace", "icon": "🌐", "description": "A native macOS computer-assisted translation app with a bilingual segment editor, local translation memory and document previews.", "features": ["Bilingual segment editing and translation status", "Local translation memory with exact and fuzzy matches", "Side-by-side document preview", "Find and replace across project segments", "Document import, export and on-device OCR"], "tech": ["SwiftUI", "SQLite / GRDB", "PDFKit", "Vision"], "highlights": "Published on the Mac App Store under my developer account. Keeps project editing and translation memory local, with optional machine-translation providers. The screenshots show an English-to-Serbian travel-guide sample.", "gallery": "Translato", "gallerySummary": "Translate documents segment by segment, reuse translation memory and review the result in a native Mac workspace.", "links": [{"label": "Translato on the App Store", "url": "https://apps.apple.com/rs/app/translato/id6815766459?mt=12"}, {"label": "My App Store developer profile", "url": "https://apps.apple.com/rs/developer/milos-stevanovic/id6811582503"}]},
         orbit: {"name": "Orbit", "type": "Native iOS & macOS Project Management", "icon": "🪐", "description": "A native SwiftUI workspace for projects and issues, with dedicated iPhone and macOS layouts. The current app stores each workspace locally and starts with demo projects.", "features": ["Cross-project dashboard and personal focus", "Five-state issue board and workspace search", "Project creation, team assignment and scheduling", "Archive and restore project workflows", "Local persistence across app launches"], "tech": ["SwiftUI", "macOS", "iOS", "Local Persistence"], "highlights": "A working local project-management app. The screenshots use bundled demo projects; cloud sync and Jira integration are not part of the current build.", "gallery": "Orbit", "gallerySummary": "Plan projects, track issues and manage teams in native iPhone and Mac layouts. Shown with demo data."},
         zoopal: {
@@ -261,7 +292,8 @@ window.CONTENT_DATA = {
             tech: ['Swift', 'SpriteKit', 'Core Animation', 'Game Physics', 'Sound Effects', 'Game Center'],
             gallerySummary: 'A SpriteKit arcade game with daily challenges, illustrated guides and power-ups on iPhone and iPad.',
             gallery: 'Cute Bubble Chase',
-            highlights: 'A pure fun project. SpriteKit physics, springy animations and difficulty tuning until the cat felt just right.'
+            highlights: 'A pure fun project. SpriteKit physics, springy animations and difficulty tuning until the cat felt just right.',
+            links: [{ label: 'Cute Bubble Chase on the App Store', url: 'https://apps.apple.com/rs/app/cute-bubble-chase/id6811705376' }]
         },
         endava: {
             name: 'Endava Projects',
@@ -310,7 +342,8 @@ window.CONTENT_DATA = {
             tech: ['SwiftUI', 'SpriteKit', 'MultipeerConnectivity', 'Network.framework', 'SwiftPM', 'XcodeGen'],
             gallerySummary: 'Corporate-satire card battles with a redesigned home, illustrated executives and collectible card packs.',
             gallery: 'BugCorpGame',
-            highlights: 'Developed with The Hive, with hands-on engineering review and gameplay validation.'
+            highlights: 'Developed with The Hive, with hands-on engineering review and gameplay validation.',
+            links: [{ label: 'Bug Corp Duel on the App Store', url: 'https://apps.apple.com/rs/app/bug-corp-duel/id6811625352' }]
         },
         beambike: {
             name: 'BeamBike',
@@ -347,7 +380,7 @@ window.CONTENT_DATA = {
             highlights: 'The gallery shows the 6 October 2026 release-build captures with fictional clubs and players. This build uses the Football Director name in its interface.',
             gallery: 'Touchline Atlas Mobile',
             gallerySummary: 'Explore career creation, club news, the season overview and club management across iPhone and iPad.',
-            links: []
+            links: [{ label: 'Touchline Atlas Mobile on the App Store', url: 'https://apps.apple.com/rs/app/touchline-atlas-mobile/id6819656561' }]
         },
         vaskotaxi: {
             name: 'VaskoTaxi',
@@ -402,7 +435,7 @@ window.CONTENT_DATA = {
             highlights: 'Small product, lots of data modelling - ingredients, recipes, plans and nutrition all had to stay consistent. Built with The Hive.',
             gallerySummary: 'Browse recipes and cook with guided steps and timers. Compare the iPhone layout with the dedicated iPad sidebar and wide cooking workspace.',
             gallery: 'Kuvar',
-            links: []
+            links: [{ label: 'Kuvar on the App Store', url: 'https://apps.apple.com/rs/app/kuvar/id6812273637' }]
         },
         imovo: {
             name: 'iMovo',
@@ -520,7 +553,8 @@ window.CONTENT_DATA = {
             contributions: [
                 'Wellness Spot: native iOS and Android features and a separate Next.js operations portal',
                 'Sjaj: booking and job management across web, mobile and a shared API',
-                'ZooPal: Android pet profiles, photo diaries and health records with offline storage and API integration'
+                'ZooPal: Android pet profiles, photo diaries and health records with offline storage and API integration',
+                'FIMORA: released a native iPhone nutrition and habits app with a bilingual offline food catalog'
             ],
             focus: ['Swift', 'Kotlin', 'Jetpack Compose', 'Next.js', 'React Native', 'NestJS', 'PostgreSQL']
         },
